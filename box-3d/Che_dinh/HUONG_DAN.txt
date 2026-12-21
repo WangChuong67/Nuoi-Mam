@@ -1,0 +1,31 @@
+MẦM BOX V3  •  TẤM CHE ĐỈNH  •  C698 + 3525
+
+Chỉ in một tấm. Giữ nguyên mặt trước, nắp sau và chân đế V3.
+Hai bản dùng cùng cửa gió và gờ định vị, chỉ khác ô microSD.
+
+• Mam_V3_Che_dinh_khe_SD.stl   Có khe 17,2 × 5,6 mm để tiếp cận thẻ.
+• Mam_V3_Che_dinh_kin_SD.stl   Che kín ô thẻ. Cần nhấc tấm che khi đổi thẻ.
+
+In ở tỉ lệ 100% theo mm, đúng chiều đã đặt trong STL. Mặt có logo
+úp xuống bàn, hai gờ hướng lên. Dùng PLA hoặc PETG, đầu phun 0,4 mm,
+lớp 0,2 mm, 3 đường thành, 4 lớp trên và 4 lớp dưới. Tắt support.
+Kích thước bao 94 × 24,4 × 3,4 mm, gồm bản dày 1,6 và gờ cao 1,8 mm.
+Với băng keo 0,2 mm, tấm nhô khoảng 1,8 mm so với mặt đỉnh.
+
+LẮP
+1. Đặt hộp quay màn hình về phía bạn. Đặt thử phần có lá mầm bên
+   phải, miếng nhô rộng hướng về màn hình. Hai gờ ở dưới lọt vào
+   hai đầu của cửa gió dài 71,4 mm. Gờ chỉ để căn vị trí.
+2. Kiểm tra mép thẻ không cấn nắp. Với bản có khe, thử đưa thẻ vào
+   và lấy ra trước khi dán. Dừng nếu phải ép. Gỡ ba via ở gờ nếu có.
+3. Xem ảnh Vi_tri_dan_bang_keo.png, mặt trong hướng lên. Dán băng
+   dính hai mặt mỏng khoảng 0,2 mm đúng hai vùng màu cam. Miếng trái
+   4 × 8 mm, miếng phải 12 × 8 mm. Chừa trống các lỗ và hai gờ.
+   Cả hai miếng đều bám vào nắp sau màu xanh để có thể tách vỏ.
+4. Căn lại hai gờ, ấn nhẹ hai đầu. Thử quạt, kiểm tra luồng khí
+   và tiếng rung. Nếu thấy gió yếu hoặc quá nóng, tháo tấm ra kiểm tra.
+
+Hai mẫu có 15 khe thoát gió, mỗi khe 3,47 × 10,2 mm bo góc.
+Đã kiểm tra hình học trên STEP của Mầm Box V3 C698 + 3525 và kiểm tra
+lưới STL kín. Chưa in thử, đo lưu lượng gió hoặc thử thao tác thẻ thật.
+Màu trong ảnh mô phỏng chỉ để phân biệt chi tiết.

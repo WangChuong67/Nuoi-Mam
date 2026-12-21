@@ -1,0 +1,26 @@
+﻿Mầm V3.1
+
+• Thông tin mạch và sơ đồ LCDWiki
+https://www.lcdwiki.com/4.0inch_ESP32-S3_Display
+https://www.lcdwiki.com/res/ES3C40P/4.0inch_ESP32-S3_Display_Schematic.pdf
+
+• Gemini Live API, WebSocket và quản lý khóa
+https://ai.google.dev/gemini-api/docs/live-api/get-started-websocket
+https://ai.google.dev/gemini-api/docs/live-api/capabilities
+https://ai.google.dev/gemini-api/docs/live-api/session-management
+https://ai.google.dev/gemini-api/docs/api-key
+
+• Weather data by Open-Meteo, CC BY 4.0. Thông tin dự báo được làm tròn và dùng để chọn khung cảnh.
+https://open-meteo.com/
+https://open-meteo.com/en/docs
+https://creativecommons.org/licenses/by/4.0/
+
+• Các câu nhắc tiếng Việt được tổng hợp với Piper và giọng vi_VN-vais1000-medium. Đã đổi tần số lấy mẫu và nén thành µ-law, 16 kHz. Chỉ âm thanh tổng hợp nằm trong firmware.
+https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000/medium
+VAIS 1000 Vietnamese Speech Synthesis Corpus, CC BY 4.0
+https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus
+https://creativecommons.org/licenses/by/4.0/
+
+• Chữ Nunito Bold được kết xuất thành bitmap. Giấy phép SIL Open Font License trong OFL.txt.
+• Arduino ESP32, ESP-IDF và mbedTLS dùng từ bộ công cụ Arduino ESP32 2.0.17.
+https://github.com/espressif/arduino-esp32/tree/2.0.17

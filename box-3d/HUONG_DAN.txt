@@ -1,0 +1,72 @@
+MẦM BOX V3   •   LCDWiki ES3C40P 4 inch
+Quạt Toshiba C698 70 × 70 × 7 mm   /   Loa 3525 35 × 25 × 6,2 mm
+
+NẾU ĐÃ CÓ MẶT TRƯỚC VÀ HAI CHÂN
+In Mam_V3_Nap_va_thanh_giu.stl một lần. Tệp chứa nắp và thanh giữ
+rời, đặt sẵn trên bàn 134,7 × 80 mm. Nếu dùng hai màu, thay tệp
+chung bằng hai tệp trong thư mục STL. Không in cả hai phương án.
+Mặt trước, hai chân, bốn vít nắp và hai nút B/R dùng lại được.
+Miếng che đỉnh của nắp cũ không nằm trong bộ này vì cửa gió đã dịch.
+
+NẾU IN MỚI TỪ ĐẦU
+In thêm 1 mặt trước, 2 chân và 1 bộ nút đôi trong thư mục Phu_tung.
+Hai tệp STEP dùng để chỉnh sửa nắp và xem cụm lắp CAD, không dùng
+để in nguyên khối. Ảnh minh họa trong thư mục Anh thể hiện vị trí,
+hình dáng quạt và đường dây chỉ mang tính minh họa.
+
+VẬT LIỆU VÀ VÍT
+• Nắp và thanh giữ dùng PETG hoặc PLA, đầu phun 0,4 mm, lớp 0,2 mm,
+  4 đường thành, 5 lớp đáy và đỉnh, infill 20%, tỉ lệ 100%, đơn vị mm.
+  Để mặt ngoài nắp áp bàn in theo tệp. Xem trước lớp bắc cầu ngắn
+  ở rãnh dây rút và hốc vít. Thường có thể tắt support.
+• Thanh giữ loa cần thêm 2 vít tự ren nhựa 2,5 × 6 mm đầu thấp.
+  Tính chiều dài từ dưới đầu vít. Lỗ mồi Ø2,1 mm. Đầu vít tối đa
+  Ø5,5 mm, cao tối đa 2,2 mm. Thử bằng tay trước khi ráp linh kiện.
+• Nếu in mới, dùng thêm 4 vít 2,5 × 6 cho bo và 4 vít 2,5 × 16 cho nắp.
+  In nút B/R lớp 0,12–0,16 mm, gờ tròn ở đáy, 100% infill.
+
+LẮP TỪ MẶT TRONG CỦA NẮP
+Rút USB và ngắt pin. Đặt nắp như ảnh, cửa dài ở trên và hai ống
+nút bên trái. Ráp thử khô trước khi dán. Không ép nếu bị cấn.
+
+1. QUẠT BÊN TRÁI
+   Đặt mặt hút tròn hướng về phía PCB. Cạnh thổi hình chữ nhật
+   hướng vào khe dài 71,4 mm phía trên. Căn quạt giữa các gờ.
+   Cố định các phần phẳng của khung tĩnh bằng băng dính hai mặt
+   dày khoảng 0,6 mm. Tránh lưới, cửa gió và tất cả phần quay.
+   Có thể gia cố bằng hai dây rút bản 2,5 mm dày tối đa 0,9 mm,
+   luồn qua các cặp lỗ hai đầu rãnh ngang. Chỉ dùng nếu dây tì
+   hoàn toàn lên khung cứng, không chặn cánh. Đặt khóa dây bên trong
+   cách xa PCB và chân vít. Không cần biết khoảng cách lỗ tai quạt.
+   Đặt đoạn dây mảnh vào rãnh chữ U ở cạnh dưới phía phải, rộng
+   7,8 mm, sâu 7,6 mm, cạnh dãy 7 khe gió. Để đầu USB phía ngoài.
+   Cố định dây sát khung. Cấp nguồn qua đầu USB 5 V sẵn có của quạt.
+
+2. LOA BÊN PHẢI
+   Hốc 26 × 36 mm cho loa 25 × 35 × 6,2 mm đặt dọc. Mặt phát âm
+   hướng vào chín khe. Đệm dày 0,5 mm ở mép cứng của loa, không
+   dán lên màng. Xoay đầu dây về khe hở phù hợp giữa các gờ.
+   Đặt thanh giữ chéo từ trụ trên trái xuống trụ dưới phải. Khoảng
+   từ sàn hốc đến mặt dưới thanh là 7,5 mm. Với loa 6,2 mm và đệm
+   0,5 mm, còn khoảng 0,8 mm cho đệm mút mềm phía lưng. Chọn mút
+   theo loa thực tế để không rung và không ép biến dạng. Bắt nhẹ
+   hai vít 2,5 × 6. Không kẹp dây dưới thanh giữ.
+   Gom dây 150 mm ở sát mép. Cắm đầu 2P 1,25 mm vào SPEAKER,
+   không cắm vào BAT. 4 Ω / 3 W là định mức loa, không phải cam
+   kết công suất đầu ra của bo. Thử từ mức âm lượng thấp.
+
+3. ĐÓNG HỘP
+   Nếu có nút rời, luồn đầu chữ qua ống từ trong ra ngoài, gờ lớn
+   ở phía bo. B ở trên, R ở dưới khi đặt nắp như ảnh. Đối chiếu
+   với ký hiệu trên bo. Không dán keo. Kiểm tra hai nút trượt tự do.
+   Khép thử bằng tay, kiểm tra dây, cổng và nút, rồi siết chéo
+   4 vít 2,5 × 16. Nếu không khít, mở ra kiểm tra thay vì siết ép.
+   Đặt lại trên chân cũ, tránh che cửa gió dưới. Thử quạt riêng
+   và kiểm tra tiếng cọ trước khi dùng loa và mic.
+
+GIỚI HẠN
+Kích thước vỏ 122 × 80 × 30 mm, chưa tính phần nhô của nút và đế.
+Kiểm tra CAD dùng kích thước bao của quạt và loa trong ảnh, thử
+thêm 0,3 mm mỗi bên theo chiều dài và rộng. Kiểm tra cả tai quạt
+và vị trí đầu dây của linh kiện thật. Chưa in hoặc đo nhiệt, độ ồn.
+Nguồn hình học bo tham chiếu https://www.lcdwiki.com/4.0inch_ESP32-S3_Display
